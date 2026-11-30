@@ -25,14 +25,15 @@ In Computer Science, $LaTeX{}$ can also be used to denote algorithms, boolean lo
 > [!TIP]
 > Boolean Logic is very prevalent in proofs and truth tables.
 
-**Boolean Logic:**
+#### Boolean Logic:
+
 | Symbol | Meaning | $LaTeX{}$ Code |
 | ---------- | -------------------------------------------------------------------------------- | -------------- |
 | $\land$ | **Conjunction:** True and only if both inputs are True. | `$\land$` |
 | $\lor$ | **Disjunction:** True if at least one input is True. | `$\lor$` |
 | $\neg$ | **NOT:** If $A$ is True than $\neg A$ if False and vice versa. | `$\neg$` |
 | $\oplus$ | **Exclusive OR:** Only yields True if the inputs are different. | `$\oplus$` |
-| $\implies$ |**Implies:** Yields False only when a True premise leads to a False conclusion. | `$\implies$`
+| $\implies$ | **Implies:** Yields False only when a True premise leads to a False conclusion. | `$\implies$` |
 | $\iff$ | **Biconditional:** Yields True only when both inputs have the exact same truth value. | `$\iff$` |
 | $\top$ | **Tautology:** A statement that is always inherently True under all conditions. | `$\top$` |
 | $\bot$ | **Contradiction:** A statement that is always inherently False under all conditions. | `$\bot$` |
@@ -66,6 +67,7 @@ to create:
 ```
 
 to create:
+
 | OLD Column 1 | OLD Column 2 | OLD Column 3 | OLD And so on ... |
 | ------------ | ------------ | ------------ | ----------------- |
 | Row 1 | Row 1 | Row 1 | Row 1 |
@@ -81,6 +83,7 @@ to create:
 | This is AND $\land$ a Boolean Operator | `This is AND $\land$ a Boolean Operator` | $\land$ | `\land` |
 
 Now you can create Truth Tables:
+
 | $P$ | $Q$ | $P \land Q$ | $P \lor Q$ | $P \implies Q$ |
 | :---: | :---: | :---: | :---: | :---: |
 | T | T | T | T | T |

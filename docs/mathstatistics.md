@@ -7,7 +7,7 @@ $LaTeX{}$ is widely used in Mathematics and Statistics courses, particularly in 
 > $y = \frac{-b \pm \sqrt{b^{2} - 4ac}}{2a}$
 > is created by nesting a plus-or-minus `\pm`, a superscript `x^{}`, and a square root `\sqrt{}` within a fraction `\frac{}{}`
 
-General Mathematical Notations:
+#### General Mathematical Notations:
 
 | #   | Symbol                                              | Meaning                | $LaTeX{}$ code                                            |
 | --- | --------------------------------------------------- | ---------------------- | --------------------------------------------------------- |
