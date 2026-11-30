@@ -3,6 +3,14 @@ site_url: https://walterga43.github.io/site
 theme:
   name: material
 
+nav:
+  - index.md
+  - yourfirstdocument.md
+  - computerscience.md
+  - mathstatistics.md
+  - physics.md
+  - moreinformation.md
+
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
